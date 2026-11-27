@@ -10,9 +10,13 @@
 
 **Versión 01:**
 
-![Circuito 01](imagenes/Circuito%2001.png)
+![Circuito 01](/imagenes/Circuito%2001.png)
 
 
 **Versión Final:**
 
-<img src="imagenes/Circuito%20Final.png" alt="Circuito Final" width="500">
+![Circuito Final](/imagenes/Circuito%20Final.png)
+
+
+
+
