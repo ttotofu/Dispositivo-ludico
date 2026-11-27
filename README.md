@@ -2,10 +2,11 @@
 
 ## Dispositivos lowtech e interfaces interactivas 
 
-**Equipo:** 404 
-
 **Problematica:**  Uso prolongado de pantallas en preadolescentes
 
+**Equipo:** 404 
+
+**Foto del equipo** 
 <img width="190" height="150" alt="foto_equipo" src="https://github.com/user-attachments/assets/16e115ac-b255-4b4b-85ee-e83c7270e75e" />
 
 ## Descripción
